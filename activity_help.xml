@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:background="@drawable/shape5"
+    android:layout_height="match_parent"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:text="About App"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="8dp"
+            android:textColor="#144E2D"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="This app helps users to find nearby EV charging stations, view station details, give ratings and reviews, and easily locate charging points."
+            android:layout_marginTop="4dp"
+            android:textColor="#144E2D"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- How to Use -->
+        <TextView
+            android:text="How to Use App"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"
+            android:textColor="#144E2D"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="1. Login or Register into the app\n2. View nearby charging stations\n3. Click on station to see details\n4. Book charging Station\n5. Give rating and review"
+            android:layout_marginTop="4dp"
+            android:layout_width="match_parent"
+            android:textColor="#144E2D"
+            android:layout_height="wrap_content"/>
+
+        <!-- Booking & Rating -->
+        <TextView
+            android:text="Rating And Review Help"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"
+            android:textColor="#144E2D"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="• Rating can be given after charging\n• One rating per station\n• Give honest feedback for better service"
+            android:layout_marginTop="4dp"
+            android:layout_width="match_parent"
+            android:textColor="#144E2D"
+            android:layout_height="wrap_content"/>
+
+        <!-- FAQ -->
+        <TextView
+            android:text="Common Issues"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"
+            android:textColor="#144E2D"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="• Station not visible? Check internet and location\n• Rating not submitted? Try again later\n• App slow? Restart app"
+            android:layout_marginTop="4dp"
+            android:layout_width="match_parent"
+            android:textColor="#144E2D"
+            android:layout_height="wrap_content"/>
+
+        <!-- Contact -->
+        <TextView
+            android:text="Contact Support"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"
+            android:textColor="#144E2D"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="Email:aditipatil@123gmail.com"
+            android:layout_marginTop="4dp"
+            android:textColor="#144E2D"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- App Info -->
+        <TextView
+            android:text="App Information"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"
+            android:textColor="#144E2D"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:textColor="#144E2D"
+            android:layout_marginTop="4dp"
+            android:text="Version: 1.0\nProject: E-Vehicle Charging Station Finder" />
+
+    </LinearLayout>
+</ScrollView>

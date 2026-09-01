@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Background Image -->
+    <ImageView
+        android:id="@+id/bgImage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/findsta" />
+    <!-- Overlay -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="18dp"
+        android:background="#80000000">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="600dp"
+            android:background="@drawable/shape3"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="147dp"
+                android:layout_height="137dp"
+                android:layout_marginBottom="10dp"
+                android:src="@drawable/user" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="25dp"
+                android:text="Admin Profile"
+                android:textColor="@color/white"
+                android:textSize="30dp">
+
+            </TextView>
+
+            <View
+                android:layout_width="wrap_content"
+                android:layout_height="3dp"
+                android:layout_marginBottom="20dp"
+                android:background="@color/white" />
+
+            <!-- Name -->
+            <TextView
+                android:id="@+id/txtname"
+                android:layout_width="320dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="15dp"
+                android:background="@drawable/shape4"
+                android:textColor="@color/black"
+                android:textSize="20dp">
+
+            </TextView>
+
+            <!-- Email -->
+            <TextView
+                android:id="@+id/txtemail"
+                android:layout_width="320dp"                android:layout_height="wrap_content"
+                android:layout_marginBottom="15dp"
+                android:background="@drawable/shape4"
+                android:textColor="@color/black"
+                android:textSize="20dp">
+
+            </TextView>
+
+            <!-- Password -->
+            <TextView
+                android:id="@+id/txtpass"
+                android:layout_width="320dp"                android:layout_height="wrap_content"
+                android:layout_marginBottom="15dp"
+                android:background="@drawable/shape4"
+                android:textColor="@color/black"
+                android:textSize="20dp">
+
+            </TextView>
+
+            <!-- Mobile -->
+            <TextView
+                android:id="@+id/txtmobile"
+                android:layout_width="320dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="15dp"
+                android:background="@drawable/shape4"
+                android:textColor="@color/black"
+                android:textSize="20dp">
+
+            </TextView>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="10dp"
+                android:layout_margin="6dp">
+
+                <Button
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Update"
+                    android:backgroundTint="#29540F"
+                    android:padding="10dp"
+                    android:layout_marginRight="20dp"
+                    android:onClick="btnupdateadmin"/>
+
+                <Button
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Logout"
+                    android:padding="10dp"
+                    android:backgroundTint="#29540F"
+                    android:onClick="btnlogout"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </LinearLayout>
+
+</RelativeLayout>

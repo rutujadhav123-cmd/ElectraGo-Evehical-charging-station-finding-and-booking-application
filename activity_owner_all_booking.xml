@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+android:orientation="vertical"
+android:padding="10dp"
+android:background="@drawable/booking"
+android:layout_width="match_parent"
+android:layout_height="match_parent">
+
+<TextView
+    android:layout_marginTop="20dp"
+    android:layout_width="match_parent"
+    android:layout_height="50dp"
+    android:text="All Bookings"
+    android:textSize="22sp"
+    android:gravity="center"
+    android:textStyle="bold"
+    android:background="#0C5226"
+    android:textColor="#FFFFFF"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerOwnerBookings"
+        android:layout_width="389dp"
+        android:layout_height="699dp"
+        android:clipToPadding="false"
+        android:padding="8dp"
+        android:scrollbars="vertical" />
+</LinearLayout>

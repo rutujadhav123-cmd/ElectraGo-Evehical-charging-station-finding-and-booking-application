@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:background="@drawable/booking"
+    android:layout_height="match_parent">
+
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_marginTop="40dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#0086DBC5">
+
+        <LinearLayout
+            android:layout_width="371dp"
+            android:layout_height="414dp"
+            android:background="#FFFFFF"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/txtStationName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="50dp"
+                android:text="Station Name"
+                android:textColor="#105D31"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginBottom="8dp"
+                android:text="Select Charger Type"
+                android:textColor="#000000"
+                android:textSize="16sp" />
+
+            <Spinner
+                android:id="@+id/spinnerCharger"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="30dp" />
+
+            <TextView
+                android:id="@+id/txtSelectDate"
+                android:layout_width="286dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:background="#DDDDDD"
+                android:padding="10dp"
+                android:text="Select Date"
+                android:textColor="#000000"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/txtSelectTime"
+                android:layout_width="284dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="30dp"
+                android:background="#DDDDDD"
+                android:padding="10dp"
+                android:text="Select Time"
+                android:textColor="#000000"
+                android:textSize="16sp" />
+
+
+            <Button
+                android:id="@+id/btnConfirmBook"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#1C5031"
+                android:layout_margin="8dp"
+                android:text="Confirm Booking" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

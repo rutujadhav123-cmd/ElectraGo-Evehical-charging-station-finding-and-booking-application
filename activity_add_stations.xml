@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/addsta">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_marginTop="40dp"
+        android:layout_marginRight="20dp"
+        android:layout_marginLeft="20dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/shape3"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_margin="40dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add EV Station"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:background="@drawable/shape4"
+            android:textColor="#333333"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Owner Name" android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/ownername"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Owner Name"
+            android:background="@drawable/shape5"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Email" android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/ownemail"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Email"
+            android:background="@drawable/shape5"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+
+
+        <!-- Station Name -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="PassWord" android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/pass"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Password"
+            android:background="@drawable/shape5"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Station Name" android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/stationname"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Station Name"
+            android:background="@drawable/shape5"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Mobile No:" android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/mobile"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Mobile No"
+            android:background="@drawable/shape5"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+
+
+        <!-- City -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="City" android:textStyle="bold"/>
+        <EditText
+            android:id="@+id/city"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="City"
+            android:background="@drawable/shape5"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Charger Type -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Charger Type" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+        <RadioGroup
+            android:id="@+id/rgCharger"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+            <RadioButton android:id="@+id/rbFast" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="Fast Charger" android:checked="true"/>
+            <RadioButton android:id="@+id/rbNormal" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="Normal Charger"
+                android:layout_marginStart="24dp"/>
+        </RadioGroup>
+
+        <!-- Latitude -->
+        <EditText
+            android:id="@+id/lattitude"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Latitude"
+            android:inputType="numberDecimal"
+            android:background="@drawable/shape5"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Longitude -->
+        <EditText
+            android:id="@+id/longitude"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Longitude"
+            android:inputType="numberDecimal"
+            android:background="@drawable/shape5"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Availability -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Availability"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <Spinner
+            android:id="@+id/spinnerAvailability"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Future Open Time -->
+        <TextView android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Available From (Optional)"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnPickTime"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:backgroundTint="#739225"
+            android:text="Select Date and Time"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Add Station Button -->
+        <Button
+            android:id="@+id/saveStation"
+            android:layout_width="wrap_content"
+            android:layout_height="58dp"
+            android:layout_gravity="center"
+            android:backgroundTint="#28592B"
+            android:text="Add Station"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:layout_marginBottom="40dp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>

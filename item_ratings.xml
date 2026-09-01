@@ -1,0 +1,43 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="600dp"
+    android:orientation="vertical"
+    android:background="@drawable/rate"
+    android:gravity="center"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="279dp"
+        android:layout_marginTop="140dp"
+        android:background="@drawable/shape6"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <RatingBar
+            android:id="@+id/ratingBar"
+            android:layout_width="257dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:numStars="5"
+            android:progressTint="#FFD700"
+            android:secondaryProgressTint="#FFD700"
+            android:stepSize="1.0" />
+
+        <EditText
+            android:id="@+id/edtReview"
+            android:layout_width="263dp"
+            android:layout_height="84dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/shape3"
+            android:hint="Write your review" />
+
+        <Button
+            android:id="@+id/btnSubmitRating"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#E0A630"
+            android:text="Submit Rating" />
+    </LinearLayout>
+</LinearLayout>

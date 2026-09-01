@@ -1,0 +1,77 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:background="@drawable/market1"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="387dp"
+        android:layout_height="539dp"
+        android:layout_marginLeft="135dp"
+        android:background="@drawable/shape8"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:layout_marginBottom="5dp"
+            android:layout_marginRight="25dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="53dp"
+                android:layout_height="42dp"
+                android:src="@drawable/rup1" />
+
+            <TextView
+                android:layout_width="294dp"
+                android:layout_height="43dp"
+                android:layout_marginRight="105dp"
+                android:layout_marginBottom="30dp"
+                android:fontFamily="serif"
+                android:text="Market Rates:"
+                android:textColor="#073517"
+                android:textSize="26dp"
+                android:textStyle="bold" />
+
+
+        </LinearLayout>
+
+
+        <TextView
+            android:id="@+id/txtNormalRate"
+            android:layout_width="217dp"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="55dp"
+            android:background="@drawable/shape4"
+            android:text="Normal Charging Rate"
+            android:textColor="#08421F"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/txtFastRate"
+            android:layout_width="219dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginRight="55dp"
+            android:background="@drawable/shape4"
+            android:text="Fast Charging Rate"
+            android:textColor="#08421F"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/btnLoadRates"
+            android:layout_width="209dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="50dp"
+            android:backgroundTint="#065226"
+            android:text="Tap to get charge Rates" />
+    </LinearLayout>
+</LinearLayout>
+
+

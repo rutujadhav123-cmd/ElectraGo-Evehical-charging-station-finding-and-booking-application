@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:background="@drawable/shape5"
+    android:layout_height="match_parent"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:orientation="vertical">
+
+        <!-- About Owner Panel -->
+        <TextView
+            android:text="Owner Panel Help"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#144E2D"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="This panel helps station owners manage their charging stations, view bookings, and monitor ratings and reviews."
+            android:layout_marginTop="4dp"
+            android:textColor="#144E2D"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Manage Station -->
+        <TextView
+            android:text="Manage Station"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"
+            android:textColor="#144E2D"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="1. Add new charging station\n2. Update station details\n3. Set charging price\n4. View station availability"
+            android:layout_marginTop="4dp"
+            android:textColor="#144E2D"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Booking Management -->
+        <TextView
+            android:text="Booking Management"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"
+            android:textColor="#144E2D"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="• View user bookings\n• Accept or manage bookings\n• Track charging sessions"
+            android:layout_marginTop="4dp"
+            android:textColor="#144E2D"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Ratings & Reviews -->
+        <TextView
+            android:text="Ratings and Reviews"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"
+            android:textColor="#144E2D"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="• View ratings given by users\n• Monitor feedback to improve service\n• Ensure customer satisfaction"
+            android:layout_marginTop="4dp"
+            android:textColor="#144E2D"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Common Issues -->
+        <TextView
+            android:text="Common Issues"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"
+            android:textColor="#144E2D"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="• Station not updating? Check internet connection\n• Reviews not visible? Refresh the page\n• Booking issues? Restart app"
+            android:layout_marginTop="4dp"
+            android:textColor="#144E2D"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Contact -->
+        <TextView
+            android:text="Owner Support"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"
+            android:textColor="#144E2D"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="Email: support@electrago.com"
+            android:layout_marginTop="4dp"
+            android:textColor="#144E2D"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- App Info -->
+        <TextView
+            android:text="App Information"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"
+            android:textColor="#144E2D"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#144E2D"
+            android:layout_marginTop="4dp"
+            android:text="Version: 1.0\nOwner Panel - E-Vehicle Charging Station Finder" />
+
+    </LinearLayout>
+</ScrollView>
